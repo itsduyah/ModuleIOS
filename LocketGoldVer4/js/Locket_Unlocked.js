@@ -45,7 +45,7 @@ if (/locket/i.test(ua) || obj.entries || obj.state) {
             tag: "LOCKET GOLD",
             tag_gradient: true,
             tag_style: "gold_gradient",
-            title: "Đã mở khoá Locket Gold 💛",
+            title: "LOCKET GOLD VERSION 4",
             image_url: "https://raw.githubusercontent.com/Two1710/DN-Locket/refs/heads/main/img/banner.png",
             image_link: "https://raw.githubusercontent.com/Two1710/DN-Locket/refs/heads/main/img/banner.png",
             feature_set: [{
