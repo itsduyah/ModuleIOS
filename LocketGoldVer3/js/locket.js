@@ -13,7 +13,7 @@ try {
 
 obj.subscriber = obj.subscriber || {};
 
-const purchaseDate = "2024-05-18T08:30:00Z";
+const purchaseDate = "2026-12-01T08:30:00Z";
 const expiresDate = "2099-12-31T23:59:59Z";
 
 // Thông báo bản quyền
