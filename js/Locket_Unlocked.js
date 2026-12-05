@@ -57,7 +57,7 @@ if (ua.includes("Locket")) {
             title: "Đã mở khoá Locket Gold 💛",
             feature_set: [
                 {
-                    title: "Nhớ follow kênh phở bò: itsduyah nhé ✨",
+                    title: "Nhớ follow phở bò: itsduyah nhé ✨",
                     body: "Chúc bạn dùng Locket Gold vui vẻ 🥳",
                     imageURL: "https://github.com/itsduyah/ModuleIOS/blob/main/LocketGoldVer4/img/banner.jpeg?raw=true"
                 }
