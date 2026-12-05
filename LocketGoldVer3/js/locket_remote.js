@@ -24,7 +24,7 @@ const popupConfig = {
   "title": "Đã mở khoá Locket Gold 💛",
   "feature_set": [
     {
-      "title": "Nhớ follow kênh phở bò: itsduyah nhé ✨",
+      "title": "Nhớ follow phở bò: itsduyah nhé ✨",
       "body": "Chúc bạn dùng Locket vui vẻ 🫪.",
       "imageURL": "https://github.com/itsduyah/ModuleIOS/blob/main/LocketGoldVer4/img/banner.jpeg?raw=true"
     }
