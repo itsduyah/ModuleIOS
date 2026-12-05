@@ -49,8 +49,8 @@ if (/locket/i.test(ua) || obj.entries || obj.state) {
             image_url: "https://raw.githubusercontent.com/Two1710/DN-Locket/refs/heads/main/img/banner.png",
             image_link: "https://raw.githubusercontent.com/Two1710/DN-Locket/refs/heads/main/img/banner.png",
             feature_set: [{
-                title: "Cao Dương Nghĩa (Two1710) 💛",
-                body: "Đã kích hoạt thành công Locket Gold VIP 💛"
+                title: "Nhớ Follow kênh phở bò: itsduyah",
+                body: "Chúc bạn dùng Locket vui vẻ"
             }],
             primary_button_title: "Xong",
             campaign: "locket_gold_activation_success_20261205",
