@@ -1,5 +1,5 @@
-﻿#!name=itsduyahVer4
-#!desc=itsduyah
+#!name=itsduyahVer4
+#!desc=Locket Gold
 
 [Rule]
 AND,((DOMAIN-SUFFIX,googlevideo.com),(PROTOCOL,UDP)),REJECT
