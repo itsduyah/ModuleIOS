@@ -45,12 +45,12 @@ if (/locket/i.test(ua) || obj.entries || obj.state) {
             tag: "LOCKET GOLD",
             tag_gradient: true,
             tag_style: "gold_gradient",
-            title: "Thông Báo !",
+            title: "Đã mở khoá Locket Gold 💛",
             image_url: "https://raw.githubusercontent.com/Two1710/DN-Locket/refs/heads/main/img/banner.png",
             image_link: "https://raw.githubusercontent.com/Two1710/DN-Locket/refs/heads/main/img/banner.png",
             feature_set: [{
-                title: "Nhớ Follow kênh phở bò: itsduyah",
-                body: "Chúc bạn dùng Locket vui vẻ"
+                title: "Nhớ Follow kênh phở bò: itsduyah nhé ✨",
+                body: "Chúc bạn dùng Locket vui vẻ 🫪"
             }],
             primary_button_title: "Xong",
             campaign: "locket_gold_activation_success_20261205",
