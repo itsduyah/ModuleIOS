@@ -21,12 +21,12 @@ const popupConfig = {
   "tag": "LOCKET GOLD",
   "tag_gradient": true,
   "tag_style": "gold_gradient",
-  "title": "Locket Gold by itsduyah",
+  "title": "Đã mở khoá Locket Gold 💛",
   "feature_set": [
     {
-      "title": "Nhớ follow kênh phở bò: itsduyah ✨",
-      "body": "Chúc bạn dùng Locket vui vẻ 🎉🫪.",
-      "imageURL": "https://raw.githubusercontent.com/Two1710/Locket-DN/refs/heads/main/assets/banner.jpg"
+      "title": "Nhớ follow kênh phở bò: itsduyah nhé ✨",
+      "body": "Chúc bạn dùng Locket vui vẻ 🫪.",
+      "imageURL": "https://github.com/itsduyah/ModuleIOS/blob/main/LocketGoldVer4/img/banner.jpeg?raw=true"
     }
   ],
   "primary_button_title": "Xong",
