@@ -1,5 +1,5 @@
-﻿#!name=Locket Gold - TwoDN + 3in1
-#!desc=Two1710
+﻿#!name=Locket Gold - itsduyah + 3in1
+#!desc=itsduyah
 
 [Rule]
 AND,((DOMAIN-SUFFIX,googlevideo.com),(PROTOCOL,UDP)),REJECT
