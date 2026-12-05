@@ -49,7 +49,7 @@ if (/locket/i.test(ua) || obj.entries || obj.state) {
             image_url: "https://github.com/itsduyah/ModuleIOS/blob/main/LocketGoldVer4/img/banner.jpeg?raw=true",
             image_link: "https://github.com/itsduyah/ModuleIOS/blob/main/LocketGoldVer4/img/banner.jpeg?raw=true",
             feature_set: [{
-                title: "Nhớ Follow kênh phở bò: itsduyah nhé ✨",
+                title: "Nhớ Follow phở bò: itsduyah nhé ✨",
                 body: "Chúc bạn dùng Locket vui vẻ 🫪"
             }],
             primary_button_title: "Xong",
