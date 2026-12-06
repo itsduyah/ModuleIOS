@@ -361,9 +361,9 @@ if (/locket/i.test(ua) || obj.entries || obj.state) {
             {
                 section: "🔥 Decorative by itsduyah",
                 items: [
-                    { overlay_id: "caption:itsduyah", source: "remote", caption: { background: { colors: ["#0F2027", "#203A43", "#2C5364"] }, icon: { data: "✨", type: "emoji" }, max_lines: 1, text: "fb.com/itsduyah", text_color: "#8C1938", type: "static_content" } },
+                    { overlay_id: "caption:itsduyah", source: "remote", caption: { background: { colors: ["#D6B8E8", "#E8CDEB", "#F3D2D9"] }, icon: { data: "✨", type: "emoji" }, max_lines: 1, text: "fb.com/itsduyah", text_color: "#ffffff", type: "static_content" } },
+                    { overlay_id: "caption:18cm", source: "remote", caption: { background: { colors: ["#FFDEE9", "#FFB6C1", "#FF9AA2"] }, icon: { data: "🫪", type: "emoji" }, max_lines: 1, text: "chai dìm + cục khẳng", text_color: "#ffffff", type: "static_content" } },
                     { overlay_id: "caption:locket_gold", source: "remote", caption: { background: { colors: ["#FFD700", "#FFA500"] }, icon: { data: "💛", type: "emoji" }, max_lines: 1, text: "LOCKET GOLD", text_color: "#1A1A1A", type: "static_content" } },
-                    { overlay_id: "caption:18cm", source: "remote", caption: { background: { colors: ["#0A192F", "#172A45", "#304D6D"] }, icon: { data: "🫪", type: "emoji" }, max_lines: 1, text: "chai dìm + cục khẳng", text_color: "#1A1A1A", type: "static_content" } },
                 ]
             },
             {
