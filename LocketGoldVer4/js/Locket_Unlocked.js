@@ -358,7 +358,14 @@ if (/locket/i.test(ua) || obj.entries || obj.state) {
             "good_morning", "goodnight", "ootd", "miss_you", "custom", "halloween_2026"
         ]),
         overlay_items: JSON.stringify([
-            
+            {
+                section: "Decorative by itsduyah",
+                items: [
+                    { overlay_id: "caption:itsduyah", source: "remote", caption: { background: { colors: ["#0F2027", "#203A43", "#2C5364"] }, icon: { data: "🐳", type: "emoji" }, max_lines: 1, text: "fb.com/itsduyah", text_color: "#8C1938", type: "static_content" } },
+                    { overlay_id: "caption:locket_gold", source: "remote", caption: { background: { colors: ["#FFD700", "#FFA500"] }, icon: { data: "💛", type: "emoji" }, max_lines: 1, text: "LOCKET GOLD", text_color: "#1A1A1A", type: "static_content" } },
+                    { overlay_id: "caption:18cm", source: "remote", caption: { background: { colors: ["#0A192F", "#172A45", "#304D6D"] }, icon: { data: "💛", type: "emoji" }, max_lines: 1, text: "chai dìm + cục khẳng", text_color: "#1A1A1A", type: "static_content" } },
+                ]
+            },
             {
                 section: "🎨 General",
                 items: [
@@ -423,7 +430,8 @@ if (/locket/i.test(ua) || obj.entries || obj.state) {
             {
                 section: "✨ Neon & VIP",
                 items: [
-                    {"overlay_id": "caption:b6e7a8b9", "source": "remote", "caption": {"type": "static_content", "text": "Lạnh lùng boy nhưng lụy vãi", "text_color": "#EAF8FF", "max_lines": 1, "effect": "snow", "suggested_reactions": ["✨", "❄️", "🥶", "😭"], "background": {"colors": ["#0284C7", "#0F172A"]}, "icon": {"type": "sf_symbol", "data": "snowflake", "sfSymbol": "snowflake", "color": "#BAE6FD"}}, "sort_order": 30},
+                    {"overlay_id": "caption:b6e7a8b9", "source": "remote", "caption": {"type": "static_content", "text": "Boy lạnh lùng", "text_color": "#EAF8FF", "max_lines": 1, "effect": "snow", "suggested_reactions": ["✨", "❄️", "🥶", "😭"], "background": {"colors": ["#0284C7", "#0F172A"]}, "icon": {"type": "sf_symbol", "data": "snowflake", "sfSymbol": "snowflake", "color": "#BAE6FD"}}, "sort_order": 30},
+                    {"overlay_id": "caption:b6e7a8b9", "source": "remote", "caption": {"type": "static_content", "text": "Girl lạnh lùng", "text_color": "#EAF8FF", "max_lines": 1, "effect": "snow", "suggested_reactions": ["✨", "❄️", "🥶", "😭"], "background": {"colors": ["#0284C7", "#0F172A"]}, "icon": {"type": "sf_symbol", "data": "snowflake", "sfSymbol": "snowflake", "color": "#BAE6FD"}}, "sort_order": 30},
                 ]
             },
             {
