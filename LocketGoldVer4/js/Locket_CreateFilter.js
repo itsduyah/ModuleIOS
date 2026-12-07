@@ -1,7 +1,7 @@
 // "Tạo diện mạo" (bộ lọc tự tạo từ mô tả): giả lập /createFilter và /getFilters.
 // - createFilter: nhận mô tả của bạn, lưu thành 1 bộ lọc, trả về thành công (thay vì 403 "Feature not enabled").
 // - getFilters: trả thêm các bộ lọc đã tạo vào danh sách.
-// Khi dùng bộ lọc, app gọi generateFilteredImage -> Locket_PB_Own.js chuyển sang AI riêng của bạn.
+// Khi dùng bộ lọc, app gọi generateFilteredImage -> Locket_Photobooth.js chuyển sang AI riêng của bạn.
 var DEBUG = true;   // true: hiện thông báo mỗi lần xoá/sửa để biết app gọi gì (tắt khi xong: false)
 var KEY = "cf_list";
 var MAX_KEEP = 30;
