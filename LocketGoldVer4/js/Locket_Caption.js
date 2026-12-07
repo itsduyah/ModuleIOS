@@ -7,7 +7,7 @@ var DEBUG = false;
 // Chip trích dẫn: ["câu", "tác giả"]
 var QUOTES = [
   ["Tôi ổn, chỉ là hơi mệt thôi 🙂", "tson"],
-  ["Chúng mày điếc ko sợ súng à", "Anh Duy - Hacker Số 1 Bắc Ninh"],
+  ["muốn Love chứ không Lốp", "itsduyah"],
   ["Muốn ngồi ở một vị trí không ai ngồi được, thì phải chịu một cảm giác không ai chịu được.", "Sơn Tùng M-TP"],
   ["Cứ sống chậm lại một chút 🌿", "tson"],
   ["Nhớ ai đó nhiều lắm 💭", "tson"],
@@ -20,7 +20,7 @@ var QUOTES = [
 var NEWS = [
   "Tin nóng: tôi vẫn ổn, đừng lo",
   "Khẩn: cần cà phê ngay lập tức",
-  "Vừa xảy ra: mai lại là một ngày mới",
+  "Bệnh nhân này vừa đập đá",
   "Cập nhật: vẫn sống, vẫn đi làm",
   "Nóng: có người đang nhớ bạn"
 ];
