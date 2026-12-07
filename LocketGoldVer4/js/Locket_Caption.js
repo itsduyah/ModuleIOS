@@ -6,23 +6,15 @@ var DEBUG = false;
 
 // Chip trích dẫn: ["câu", "tác giả"]
 var QUOTES = [
-  ["Tôi ổn, chỉ là hơi mệt thôi 🙂", "tson"],
-  ["muốn Love chứ không Lốp", "itsduyah"],
-  ["Muốn ngồi ở một vị trí không ai ngồi được, thì phải chịu một cảm giác không ai chịu được.", "Sơn Tùng M-TP"],
-  ["Cứ sống chậm lại một chút 🌿", "tson"],
-  ["Nhớ ai đó nhiều lắm 💭", "tson"],
-  ["Hôm nay vậy là đủ rồi ✨", "tson"],
-  ["Không sao đâu, mai lại là một ngày mới ☀️", "tson"],
-  ["Ổn là được, không cần hoàn hảo", "tson"],
-  ["Đi chậm thôi, đường còn dài", "tson"]
+  ["Love chứ không Lốp", "itsduyah"],
+  ["Cứ tềnh tàng thôi 🍃", "itsduyah"],
+  ["Hôm nay vậy là đủ rồi 🫩", "itsduyah"],
+  ["Khi sa cơ mới biết ai là bạn", "itsduyah"],
+  ["Nhanh 1 phút, chậm cả đời", "itsduyah"]
 ];
 // Chip Tin nóng (LNN Live): sửa dòng tin tuỳ ý
 var NEWS = [
-  "Tin nóng: tôi vẫn ổn, đừng lo",
-  "Khẩn: cần cà phê ngay lập tức",
   "Bệnh nhân này vừa đập đá",
-  "Cập nhật: vẫn sống, vẫn đi làm",
-  "Nóng: có người đang nhớ bạn"
 ];
 // Các chip còn lại (không phải trích dẫn, không phải tin nóng)
 var LINES = [
