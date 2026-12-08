@@ -8,7 +8,7 @@ var DEBUG = false;
 var QUOTES = [
   ["Love chứ không Lốp", "itsduyah"],
   ["Cứ tềnh tàng thôi 🍃", "itsduyah"],
-  ["Hôm nay vậy là đủ rồi 🫩", "itsduyah"],
+  ["lỗi tại anhh", "itsduyah"],
   ["Khi sa cơ mới biết ai là bạn", "itsduyah"],
   ["Nhanh 1 phút, chậm cả đời", "itsduyah"]
 ];
